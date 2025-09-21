@@ -4,7 +4,7 @@
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.6-brightgreen)
 ![Maven](https://img.shields.io/badge/Maven-3.9+-blue)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
-![Build Status](https://github.com/USUARIO/interface-port-architecture-springboot/workflows/CI%2FCD%20Pipeline/badge.svg)
+![Build Status](https://github.com/linunezp/interface-port-architecture-springboot/workflows/CI%2FCD%20Pipeline/badge.svg)
 ![Coverage](https://img.shields.io/badge/Coverage-93%25-brightgreen)
 
 Proyecto de ejemplo con arquitectura Hexagonal (Puertos y Adaptadores) para gestión de usuarios.
