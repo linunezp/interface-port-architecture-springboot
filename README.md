@@ -1,8 +1,19 @@
 # Interface Port Architecture - Spring Boot
 
+![Java](https://img.shields.io/badge/Java-17-orange)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.6-brightgreen)
+![Maven](https://img.shields.io/badge/Maven-3.9+-blue)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+![Build Status](https://github.com/USUARIO/interface-port-architecture-springboot/workflows/CI%2FCD%20Pipeline/badge.svg)
+![Coverage](https://img.shields.io/badge/Coverage-93%25-brightgreen)
+
 Proyecto de ejemplo con arquitectura Hexagonal (Puertos y Adaptadores) para gestión de usuarios.
 
-## Características
+## 🏗️ Arquitectura
+
+Este proyecto implementa la **Arquitectura Hexagonal** (también conocida como Puertos y Adaptadores), que permite mantener el dominio de negocio independiente de los detalles técnicos de infraestructura.
+
+## 🚀 Características
 
 - ✅ **Arquitectura Hexagonal** (Puertos y Adaptadores)
 - ✅ **API REST** para gestión de usuarios 
@@ -75,12 +86,40 @@ cors.allow-credentials=true
 cors.max-age=3600
 ```
 
-## Diagramas
+## 📊 Diagramas
 
 Encuentra la vista de arquitectura, clases y secuencias en `docs/architecture.md` (formato Mermaid).
 
-## Base de datos
+## 💾 Base de datos
 
 - **Desarrollo**: H2 en memoria (automático)
 - **Pruebas**: H2 configurada en `src/test/resources/application.properties`
 - DDL auto: `create-drop` (tablas se crean y eliminan automáticamente)
+
+## 🤝 Contribución
+
+1. Fork el proyecto
+2. Crea tu feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
+4. Push a la branch (`git push origin feature/AmazingFeature`)
+5. Abre un Pull Request
+
+Por favor revisa nuestras [plantillas de issues](.github/ISSUE_TEMPLATE/) y [pull requests](.github/pull_request_template.md).
+
+## 📄 Licencia
+
+Este proyecto está licenciado bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para detalles.
+
+## 🔗 Enlaces útiles
+
+- [Documentación API (Swagger)](http://localhost:8080/swagger-ui.html) - Una vez ejecutada la aplicación
+- [Health Check](http://localhost:8080/health) - Estado de la aplicación
+- [Arquitectura Hexagonal](https://alistair.cockburn.us/hexagonal-architecture/) - Documentación original
+- [Spring Boot](https://spring.io/projects/spring-boot) - Framework oficial
+
+## 📈 Métricas
+
+- **Cobertura de Tests**: 93%
+- **Tests Unitarios**: 16
+- **Arquitectura**: Hexagonal (Puertos y Adaptadores)
+- **Calidad de Código**: Verificada con GitHub Actions
